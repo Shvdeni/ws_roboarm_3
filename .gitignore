@@ -1,0 +1,45 @@
+# Ignore generated workspace files and local developer state.
+# Source packages, launch files, configs, meshes, and docs should stay tracked.
+
+# ROS 2 / colcon generated output
+build/
+install/
+log/
+
+# Python caches from launch files and tools
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# CMake and compiler output
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.o
+*.so
+*.a
+*.dll
+*.exe
+
+# Local IDE/editor state
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime logs and temporary files
+*.log
+*.tmp
+*.bak
+core
+core.*

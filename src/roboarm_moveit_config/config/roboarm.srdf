@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="roboarm">
+  <group name="arm">
+    <chain base_link="base_link" tip_link="tool_tip"/>
+  </group>
+  <group_state name="home" group="arm">
+    <joint name="Joint_1_Joint" value="0"/>
+    <joint name="Joint_2_Joint" value="0"/>
+    <joint name="Joint_3_Joint" value="-1.2"/>
+    <joint name="Joint_4_Joint" value="-1.0"/>
+  </group_state>
+  <disable_collisions link1="base_link" link2="Joint_1_Link" reason="Adjacent"/>
+  <disable_collisions link1="Joint_1_Link" link2="Joint_2_Link" reason="Adjacent"/>
+  <disable_collisions link1="Joint_2_Link" link2="Joint_3_Link" reason="Adjacent"/>
+  <disable_collisions link1="Joint_3_Link" link2="Joint_4_Link" reason="Adjacent"/>
+  <disable_collisions link1="Joint_4_Link" link2="Sensor_Link" reason="Adjacent"/>
+  <disable_collisions link1="Sensor_Link" link2="tool_tip" reason="Adjacent"/>
+</robot>
